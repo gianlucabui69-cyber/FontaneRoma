@@ -1,0 +1,38 @@
+[
+  {
+    "id": "acqua_vergine",
+    "name": "Acqua Vergine",
+    "latinName": "Aqua Virgo",
+    "ancientEra": "19 a.C. (Marco Vipsanio Agrippa sotto Augusto)",
+    "papalRestoration": "1453 (Niccolò V) e 1570 (Pio V)",
+    "source": "Sorgenti di Salone, lungo la Via Collatina",
+    "description": "Unico acquedotto romano rimasto ininterrottamente in funzione dall'antichità fino ad oggi. Prende il nome da una leggenda secondo cui una fanciulla indicò le sorgenti ai soldati assetati. Alimenta la maggior parte delle fontane del Campo Marzio e del centro storico, inclusa la Fontana di Trevi."
+  },
+  {
+    "id": "acqua_felice",
+    "name": "Acqua Felice",
+    "latinName": "Aqua Alexandrina (ripristinato)",
+    "ancientEra": "226 d.C. (Alessandro Severo)",
+    "papalRestoration": "1585-1587 (Papa Sisto V, al secolo Felice Peretti)",
+    "source": "Sorgenti di Pantano Borghese, presso Monte Compatri",
+    "description": "Primo grande acquedotto costruito ex novo nella Roma rinascimentale, fortemente voluto da papa Sisto V per portare acqua sui colli Viminale, Quirinale ed Esquilino, fino ad allora quasi disabitati per mancanza d'acqua."
+  },
+  {
+    "id": "acqua_paola",
+    "name": "Acqua Paola",
+    "latinName": "Aqua Traiana (ripristinato)",
+    "ancientEra": "109 d.C. (Imperatore Traiano)",
+    "papalRestoration": "1608-1612 (Papa Paolo V Borghese)",
+    "source": "Sorgenti del Lago di Bracciano e dei Monti Sabatini",
+    "description": "Ripristinato da Paolo V lungo il tracciato dell'antico acquedotto Traiano per rifornire Trastevere, il Vaticano e i rioni sulla riva destra del Tevere, oltre a spingere l'acqua fino a Ponte Sisto e Piazza Farnese."
+  },
+  {
+    "id": "acqua_marcia",
+    "name": "Acqua Pia Antica Marcia",
+    "latinName": "Aqua Marcia (ripristinato)",
+    "ancientEra": "144 a.C. (Pretore Quinto Marcio Re)",
+    "papalRestoration": "1865-1870 (Papa Pio IX)",
+    "source": "Sorgenti dell'alta Valle dell'Aniene (Arsoli e Agosta)",
+    "description": "Celebre nell'antichità per la purezza e la freschezza delle sue acque, fu ripristinato da Pio IX nel XIX secolo con il nome di Acqua Pia. Alimenta tra le altre la spettacolare Fontana delle Naiadi a Piazza della Repubblica."
+  }
+]

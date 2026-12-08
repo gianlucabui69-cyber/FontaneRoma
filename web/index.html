@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fontane di Roma</title>
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('fontane_theme_preference');
+                var theme = (saved === 'light' || saved === 'dark')
+                    ? saved
+                    : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+    <link rel="stylesheet" href="styles/theme.css">
+    <link rel="stylesheet" href="styles/components.css">
+</head>
+<body data-route="explore">
+    <header class="app-header">
+        <div class="app-header-inner">
+            <a class="app-brand" href="#/explore" aria-label="Fontane di Roma, torna a Esplora">
+                <span class="app-brand-emblem" data-icon="water-drop" data-icon-size="20"></span>
+                <span class="app-brand-text">
+                    <span class="app-brand-title">Fontane di Roma</span>
+                    <span class="app-brand-subtitle">Acquedotti &amp; Storia</span>
+                </span>
+            </a>
+
+            <div class="app-header-actions">
+                <nav id="desktop-nav" class="desktop-nav" aria-label="Navigazione principale">
+                    <a class="desktop-nav-link" href="#/explore" data-nav="explore">
+                        <span class="nav-icon" data-icon="explore" data-icon-size="18"></span>
+                        <span>Esplora</span>
+                    </a>
+                    <a class="desktop-nav-link" href="#/map" data-nav="map">
+                        <span class="nav-icon" data-icon="map" data-icon-size="18"></span>
+                        <span>Mappa</span>
+                    </a>
+                    <a class="desktop-nav-link" href="#/favorites" data-nav="favorites">
+                        <span class="nav-icon" data-icon="favorite" data-icon-size="18"></span>
+                        <span>Preferiti</span>
+                    </a>
+                </nav>
+
+                <button
+                    id="theme-toggle"
+                    type="button"
+                    class="theme-toggle-btn"
+                    aria-pressed="false"
+                    aria-label="Attiva tema scuro"
+                >
+                    <span id="theme-toggle-icon" data-icon="moon" data-icon-size="18"></span>
+                    <span id="theme-toggle-label" class="theme-toggle-label">Tema scuro</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="app-main" class="app-main" tabindex="-1">
+        <div class="app-state-panel" role="status" aria-live="polite">
+            <div class="app-spinner" aria-hidden="true"></div>
+            <p class="app-state-title">Caricamento in corso…</p>
+            <p class="app-state-message">Preparazione delle fontane storiche e degli acquedotti di Roma.</p>
+        </div>
+    </main>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Navigazione inferiore">
+        <a class="mobile-nav-link" href="#/explore" data-nav="explore">
+            <span class="mobile-nav-pill" data-icon="explore" data-icon-size="22"></span>
+            <span>Esplora</span>
+        </a>
+        <a class="mobile-nav-link" href="#/map" data-nav="map">
+            <span class="mobile-nav-pill" data-icon="map" data-icon-size="22"></span>
+            <span>Mappa</span>
+        </a>
+        <a class="mobile-nav-link" href="#/favorites" data-nav="favorites">
+            <span class="mobile-nav-pill" data-icon="favorite" data-icon-size="22"></span>
+            <span>Preferiti</span>
+        </a>
+    </nav>
+
+    <script src="vendor/leaflet/leaflet.js"></script>
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
